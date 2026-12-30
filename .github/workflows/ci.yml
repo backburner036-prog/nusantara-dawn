@@ -12,3 +12,5 @@ jobs:
           test -s index.html
           test -s cover.png
           grep -qi 'nusantara\|borobudur' index.html
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
