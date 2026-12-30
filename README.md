@@ -1,5 +1,8 @@
 # Nusantara Dawn — Playable 3D World
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 A playable, explorable 3D world celebrating Indonesia's cultural guardians: a Borobudur temple diorama with gamelan instruments, a golden Garuda guardian, a wayang kulit shadow-puppet figure, and a sacred keris blade on a floating island at sunrise.
 
 **How to play:** drag to orbit, scroll to zoom, click a guardian to read its story, take the guided tour, toggle the gamelan soundscape — or press "Walk inside" to enter at eye level (WASD / arrow keys, drag to look, on-screen forward button on mobile) and light all four guardian rings.
