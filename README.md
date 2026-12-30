@@ -10,3 +10,5 @@ A playable, explorable 3D world celebrating Indonesia's cultural guardians: a Bo
 All four key 3D assets were created with Meshy AI (free plan, Image-to-3D, Meshy 6 Lite) from original reference images, color-projected as vertex colors, then hand-composed into one Three.js world with walk mode, ring quest, guardian stories, camera tour, and a WebAudio gamelan synth.
 
 Built for the Meshy Z-Axis Awards, XR track.
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
